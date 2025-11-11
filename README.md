@@ -9,7 +9,7 @@ You can use it in any web page:
 
 - Install the module (or import the code)
 - Import needed scripts
-    - `<script src="/slideshow/models/animation.js"></script>`: main script for the slideshow
+    - `<script src="/slideshow/models/slideshow.js"></script>`: main script for the slideshow
     - `<script src="/slideshow/models/audio.js"></script>`: if you need some toggable background music
     - `<script src="/slideshow/models/frame.js"></script>`: if you need links opening as modal styled frames to keep the slideshow intact while the user navigates
 - A `Slideshow` (or `window._Slideshow`) class is now ready!
