@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it" class="hide-scrollbar">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Echo - Demo</title>
+
+        <link rel="stylesheet" href="../global.css" />
+        <link rel="icon" type="image/png" href="https://echo-myth.com/favicon.ico" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <a href="https://echo-myth.com/setting" class="frame">Setting</a>
+            <a href="https://echo-myth.com/characters" class="frame">Characters</a>
+            <a href="https://echo-myth.com/story" class="frame">Story</a>
+        </header>
+
+
+        <script src="../../models/frame.js"></script>
+        <script src="../../models/audio.js"></script>
+        <script>
+            const audioUI = mountAudioToggle({
+                src: 'https://echo-myth.com/assets/music/echo-background.mp3',
+                position: 'bottom-right',
+                loop: true,
+                volume: 0.8,
+                initiallyMuted: true
+            });
+        </script>
+
+        <script src="../../models/slideshow.js"></script>
+
+        <script src="./index.js"></script>
+
+
+        <footer>
+            © <span>2025</span> |
+            All rights reserved to <a href="https://echo-myth.com">Echo</a> by <a href="mailto:info@mattiamarchesini.com">Mattia Marchesini</a>
+        </footer>
+    </body>
+</html>
