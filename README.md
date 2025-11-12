@@ -8,10 +8,10 @@
 You can use it in any web page:
 
 - Install the module (or import the code)
-- Import needed scripts
-    - `<script src="/slideshow/models/slideshow.js"></script>`: main script for the slideshow
-    - `<script src="/slideshow/models/audio.js"></script>`: if you need some toggable background music
-    - `<script src="/slideshow/models/frame.js"></script>`: if you need links opening as modal styled frames to keep the slideshow intact while the user navigates
+- Import needed scripts (assuming you installed this module in `node_modules/slideshow-js`):
+    - `<script src="/node_modules/slideshow-js/addons/audio.js"></script>`: if you need some toggable background music
+    - `<script src="/node_modules/slideshow-js/addons/frame.js"></script>`: if you need links opening as modal styled frames to keep the slideshow intact while the user navigates
+    - `<script src="/node_modules/slideshow-js/index.js"></script>`: main script for the slideshow
 - A `Slideshow` (or `window._Slideshow`) class is now ready!
     - Added audio? `window.mountAudioToggle` is available too
     - Added frame? Just add the `frame` class to `a` tags and they'll open as frames
@@ -35,7 +35,7 @@ And now you can simply add scenes to the slideshow:
 this.show.addScene(
     new Scene({
         src: './assets/epic.jpg',
-        displayDuration: this.duration,
+        displayDuration: 5000,
         animations: [
             new Anim({
                 type: 'opacity',
@@ -49,7 +49,7 @@ this.show.addScene(
                 type: 'text',
                 from: 0,
                 to: 0.92,
-                duration: this.duration / 2 - 200,
+                duration: 4000,
                 easing: 'ease-out',
                 position: 'center',
                 startAtMs: 0,
@@ -59,7 +59,7 @@ this.show.addScene(
                 type: 'scale',
                 from: 1,
                 to: 1.1, 
-                duration: this.duration,
+                duration: 1000,
                 easing: 'ease-in',
                 startAtMs: 0
             })
@@ -139,6 +139,6 @@ Want to use it in TypeScript or scoped? No problem!
 ## License
 
 This project is licensed under the **Attribution License (MIT-Style)**. 
-You are free to use and modify the code, but **you must give credit to the original author**.
+You are free to use and modify the code, would be really appreciated if you give credit to the original author.
 
 © 2025 [Mattia Marchesini](https://github.com/MattiaMarche)
